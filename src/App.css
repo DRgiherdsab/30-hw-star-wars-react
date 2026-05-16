@@ -10,6 +10,7 @@ header, footer {
   letter-spacing: 0.1em;
   text-align: justify;
 }
+.story-text >
 
 .rounded-bottom-left {
   border-bottom-left-radius: 2rem;
